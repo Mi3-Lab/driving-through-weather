@@ -1,0 +1,8 @@
+{
+ "COMMA_ROAD": {"model": "pinhole", "resolution": [1920, 1080], "fx": 2648.0, "fy": 2648.0, "cx": 960.0, "cy": 470.0,
+  "T_sensor_rig": [[0.0, 0.0, 1.0, 1.9], [-1.0, 0.0, 0.0, 0.0], [0.0, -1.0, 0.0, 1.22], [0.0, 0.0, 0.0, 1.0]],
+  "source": "openpilot's narrow road camera (2648 px focal length) at the mounting height of openpilot's MetaDrive bridge. The image centre is moved up so that the part used by the model is inside the image."},
+ "COMMA_WIDE": {"model": "pinhole", "resolution": [1920, 1080], "fx": 567.0, "fy": 567.0, "cx": 960.0, "cy": 540.0,
+  "T_sensor_rig": [[0.0, 0.0, 1.0, 1.9], [-1.0, 0.0, 0.0, 0.0], [0.0, -1.0, 0.0, 1.22], [0.0, 0.0, 0.0, 1.0]],
+  "source": "openpilot's wide road camera (567 px focal length) as a pinhole camera, like in openpilot's MetaDrive bridge. The real lens is a fisheye."}
+}

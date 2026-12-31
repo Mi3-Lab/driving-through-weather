@@ -1,0 +1,40 @@
+{
+ "CAM_SL": {
+  "model": "pinhole",
+  "T_sensor_rig": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    -0.1
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    2.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fx": 672.1992366813214,
+  "fy": 672.1992366813214,
+  "cx": 960.0,
+  "cy": 540.0,
+  "source": "SimLingo's config_simlingo.py: CARLA camera 1.5 m behind the centre of the car, 2 m high, 110 degrees wide."
+ }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+env.sh
+/assets
+/runs/
+*.log
+/code_assets.zip
+/weather_assets.zip
+/.cache/

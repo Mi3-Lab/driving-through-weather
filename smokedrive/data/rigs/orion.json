@@ -1,0 +1,230 @@
+{
+ "ORION_F": {
+  "model": "pinhole",
+  "T_sensor_rig": [
+   [
+    -0.0,
+    0.0,
+    1.0,
+    2.2
+   ],
+   [
+    -1.0,
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.6
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fx": 1371.0220864724301,
+  "fy": 1371.0220864724301,
+  "cx": 960.0,
+  "cy": 540.0,
+  "source": "ORION's orion_b2d_agent.py: CARLA camera at (0.8, 0.0, 1.60) m from the centre of the car, turned 0 degrees, 70 degrees wide."
+ },
+ "ORION_FL": {
+  "model": "pinhole",
+  "T_sensor_rig": [
+   [
+    0.819152044289,
+    0.0,
+    0.573576436351,
+    1.67
+   ],
+   [
+    -0.573576436351,
+    0.0,
+    0.819152044289,
+    0.55
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.6
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fx": 1371.0220864724301,
+  "fy": 1371.0220864724301,
+  "cx": 960.0,
+  "cy": 540.0,
+  "source": "ORION's orion_b2d_agent.py: CARLA camera at (0.27, -0.55, 1.60) m from the centre of the car, turned -55 degrees, 70 degrees wide."
+ },
+ "ORION_FR": {
+  "model": "pinhole",
+  "T_sensor_rig": [
+   [
+    -0.819152044289,
+    0.0,
+    0.573576436351,
+    1.67
+   ],
+   [
+    -0.573576436351,
+    0.0,
+    -0.819152044289,
+    -0.55
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.6
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fx": 1371.0220864724301,
+  "fy": 1371.0220864724301,
+  "cx": 960.0,
+  "cy": 540.0,
+  "source": "ORION's orion_b2d_agent.py: CARLA camera at (0.27, 0.55, 1.60) m from the centre of the car, turned 55 degrees, 70 degrees wide."
+ },
+ "ORION_B": {
+  "model": "pinhole",
+  "T_sensor_rig": [
+   [
+    -0.0,
+    0.0,
+    -1.0,
+    -0.6
+   ],
+   [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.6
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fx": 672.1992366813214,
+  "fy": 672.1992366813214,
+  "cx": 960.0,
+  "cy": 540.0,
+  "source": "ORION's orion_b2d_agent.py: CARLA camera at (-2.0, 0.0, 1.60) m from the centre of the car, turned 180 degrees, 110 degrees wide."
+ },
+ "ORION_BL": {
+  "model": "pinhole",
+  "T_sensor_rig": [
+   [
+    0.939692620786,
+    0.0,
+    -0.342020143326,
+    1.08
+   ],
+   [
+    0.342020143326,
+    0.0,
+    0.939692620786,
+    0.55
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.6
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fx": 1371.0220864724301,
+  "fy": 1371.0220864724301,
+  "cx": 960.0,
+  "cy": 540.0,
+  "source": "ORION's orion_b2d_agent.py: CARLA camera at (-0.32, -0.55, 1.60) m from the centre of the car, turned -110 degrees, 70 degrees wide."
+ },
+ "ORION_BR": {
+  "model": "pinhole",
+  "T_sensor_rig": [
+   [
+    -0.939692620786,
+    0.0,
+    -0.342020143326,
+    1.08
+   ],
+   [
+    0.342020143326,
+    0.0,
+    -0.939692620786,
+    -0.55
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.6
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fx": 1371.0220864724301,
+  "fy": 1371.0220864724301,
+  "cx": 960.0,
+  "cy": 540.0,
+  "source": "ORION's orion_b2d_agent.py: CARLA camera at (-0.32, 0.55, 1.60) m from the centre of the car, turned 110 degrees, 70 degrees wide."
+ }
+}

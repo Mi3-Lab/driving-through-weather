@@ -1,0 +1,18 @@
+{
+ "jeep": {"file": "f8024595e11c48119877c9c7cc554abc.usd"},
+ "range_rover": {"file": "d0820434bec045a2b141a4e1f71d192e.usd"},
+ "fire_engine": {"file": "f62e28287c594e19b501248aca1f3d14.usd", "drives_backwards": true},
+ "ct5": {"file": "fee53419bf07472abec92f155de467a7.usd"},
+ "mazda3": {"file": "0811f0d3785243a5ad05bd1b84457273.usd"},
+ "explorer": {"file": "7245ab8eb82248dfb93493ed9a79e1b1.usd"},
+ "c300": {"file": "34dc6085b786485db2c8940d4deac7bd.usd"},
+ "rr": {"file": "a85ccd028acb406793603ae8b2a5e696.usd"},
+ "c200": {"file": "5f131cdb7b1b487caf62ff16067f5b1c.usd"},
+ "escalade": {"file": "68ec88df589b47e797f35a15fa4e977c.usd"},
+ "rrs": {"file": "31a894c9f1f544fd931b6bb5a0762c7b.usd"},
+ "evoque": {"file": "e0bb09118ab84fe0a0530bd0df2fd74a.usd"},
+ "tahoe": {"file": "a11d407e141b4a88b2a424060075e357.usd"},
+ "pilot_car": {"paint": [0.85, 0.68, 0.12], "pilot": true},
+ "grey_car": {"paint": [0.24, 0.31, 0.38]},
+ "white_car": {"paint": [0.58, 0.58, 0.55]}
+}

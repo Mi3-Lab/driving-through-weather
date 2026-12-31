@@ -1,0 +1,21 @@
+[project]
+name = "smokedrive"
+version = "1.0"
+description = "Closed-loop tests of driving models in smoke, rain, snow, dust, fog and at night"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+driver = ["torch", "pillow", "opencv-python"]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4"]
+ignore = ["B905", "SIM105", "SIM115"]
